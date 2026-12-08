@@ -1,0 +1,22 @@
+{
+  "model_names": {
+    "text_model": "gemini-3.5-flash-lite",
+    "image_model": "gemini-2.5-flash-image",
+    "text_provider": "gemini (gemini-3.5-flash-lite)",
+    "image_provider": "gemini-image (gemini-2.5-flash-image)"
+  },
+  "prompt_version": "2.1.0",
+  "source_url": "https://bildx.ai/samples/assets/roam-front.webp",
+  "created_at": "2026-11-25T17:58:53.140525+00:00",
+  "background_source": "gradient_fallback",
+  "attempts": {
+    "copy": 2,
+    "visual_brief": 1,
+    "background_image": 2
+  },
+  "headline": "Conquer Every Trail With ROAM Lock 750",
+  "supporting_text": "Stay refreshed during commutes and hikes with a 750 ml insulated steel tumbler featuring a locking lid.",
+  "cta": "Shop ROAM Lock 750",
+  "layout_name": "lifestyle_story",
+  "grounding_passed": true
+}
